@@ -23,4 +23,5 @@ class ProductController extends AbstractController
 
         return $this->render('product/product.html.twig', compact('products'));
     }
+    
 }
