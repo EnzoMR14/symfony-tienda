@@ -2,7 +2,7 @@
 
 namespace App\Controller;
 
-use App\Service\ProductsService;
+use App\Service\ProductService;
 use App\Service\TeamService;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
@@ -10,10 +10,10 @@ use Symfony\Component\Routing\Attribute\Route;
 
 class PageController extends AbstractController
 {
-    private ProductsService $productsService;
+    private ProductService $productsService;
     private TeamService $teamService;
 
-    public function __construct(ProductsService $productsService, TeamService $teamService)
+    public function __construct(ProductService $productsService, TeamService $teamService)
     {
         // Automáticamente, Symfony sirve estos dos servicios
         $this->productsService = $productsService;

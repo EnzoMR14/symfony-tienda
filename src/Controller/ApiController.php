@@ -1,7 +1,7 @@
 <?php
 namespace App\Controller;
 
-use App\Service\ProductsService;
+use App\Service\ProductService;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\Routing\Attribute\Route;
@@ -9,9 +9,9 @@ use Symfony\Component\Routing\Attribute\Route;
 #[Route(path: '/api/productos')]
 class ApiController extends AbstractController
 {
-    private ProductsService $productsService;
+    private ProductService $productsService;
 
-    public function __construct(ProductsService $productsService)
+    public function __construct(ProductService $productsService)
     {
         $this->productsService = $productsService;
     }

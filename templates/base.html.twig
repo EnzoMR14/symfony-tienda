@@ -65,6 +65,7 @@
     <!-- Topbar End -->
     {{ include ('partials/_navigation.html.twig') }}
     {{ include ('partials/_infoProducto.html.twig') }}
+    {{ include ('partials/_cartProduct.html.twig') }}
 
 
 
@@ -170,10 +171,9 @@
     <script src="{{ asset('lib/easing/easing.min.js') }}"></script>
     <script src="{{ asset('lib/waypoints/waypoints.min.js') }}"></script>
     <script src="{{ asset('lib/owlcarousel/owl.carousel.min.js') }}"></script>
+    <script src="{{asset('js/main.js')}}"></script>
+    <script src="{{asset('js/app.js')}}"></script>
 
-    <!-- Template Javascript -->
-    <script src="{{ asset('js/main.js') }}"></script>
-    <script src="{{ asset('js/app.js') }}"></script>
 </body>
 
 </html>

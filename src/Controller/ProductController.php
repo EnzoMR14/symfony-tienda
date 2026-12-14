@@ -2,16 +2,16 @@
 
 namespace App\Controller;
 
-use App\Service\ProductsService;
+use App\Service\ProductService;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
 
 class ProductController extends AbstractController
 {
-    private ProductsService $productsService;
+    private ProductService $productsService;
 
-    public function __construct(ProductsService $productsService)
+    public function __construct(ProductService $productsService)
     {
         $this->productsService = $productsService;
     }
